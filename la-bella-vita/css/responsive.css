@@ -1,0 +1,38 @@
+@media (max-width: 1024px) {
+  nav { padding: 16px 30px; }
+  nav.scrolled { padding: 12px 30px; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    flex-direction: column;
+    background: var(--cream);
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    gap: 20px;
+  }
+
+  .nav-links.open { display: flex; }
+  .nav-links a { color: var(--dark-green) !important; }
+  .burger { display: flex; }
+
+  section { padding: 80px 30px; }
+
+  .about { grid-template-columns: 1fr; gap: 50px; }
+  .about-images { height: 400px; }
+
+  .reservation-wrap { grid-template-columns: 1fr; gap: 50px; }
+  .reservation-form { padding: 35px 25px; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px) {
+  .hero-buttons { flex-direction: column; align-items: center; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .about-stats { flex-wrap: wrap; gap: 24px; }
+  .menu-item-img { width: 70px; height: 70px; }
+}

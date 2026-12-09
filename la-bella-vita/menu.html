@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — La Bella Vita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div style="height:90px; background:var(--cream)"></div>
+
+<section class="menu-section" style="padding-top:60px">
+  <div class="section-header">
+    <div class="section-label">Полное меню</div>
+    <h2 class="section-title">Наши <em>блюда</em></h2>
+    <div class="ornament"></div>
+  </div>
+
+  <div class="menu-tabs">
+    <button class="menu-tab active" data-cat="all">Все</button>
+    <button class="menu-tab" data-cat="antipasti">Антипасти</button>
+    <button class="menu-tab" data-cat="pasta">Паста</button>
+    <button class="menu-tab" data-cat="pizza">Пицца</button>
+    <button class="menu-tab" data-cat="dolci">Десерты</button>
+  </div>
+
+  <div class="menu-grid">
+    <!-- Антипасти -->
+    <div class="menu-item" data-cat="antipasti">
+      <img class="menu-item-img" src="images/menu/bruschetta.jpg" alt="Брускетта">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Брускетта с томатами</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">450 ₽</span>
+        </div>
+        <div class="menu-item-desc">Хрустящий хлеб на гриле, свежие томаты, базилик, чеснок и оливковое масло extra virgin.</div>
+        <span class="menu-item-tag">Вегетарианское</span>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="antipasti">
+      <img class="menu-item-img" src="images/menu/carpaccio.jpg" alt="Карпаччо">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Карпаччо ди Манзо</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">890 ₽</span>
+        </div>
+        <div class="menu-item-desc">Тонко нарезанная говядина, руккола, пармезан, каперсы и трюфельное масло.</div>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="antipasti">
+      <img class="menu-item-img" src="images/menu/vitello.jpg" alt="Витело Тоннато">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Витело Тоннато</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">980 ₽</span>
+        </div>
+        <div class="menu-item-desc">Телятина, нежнейший соус из тунца, каперсы и лимонная цедра.</div>
+      </div>
+    </div>
+
+    <!-- Паста -->
+    <div class="menu-item" data-cat="pasta">
+      <img class="menu-item-img" src="images/menu/carbonara.jpg" alt="Карбонара">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Карбонара Романа</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">790 ₽</span>
+        </div>
+        <div class="menu-item-desc">Спагетти, гуанчале, желтки, пекорино романо и чёрный перец. По оригинальному рецепту.</div>
+        <span class="menu-item-tag">Хит</span>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="pasta">
+      <img class="menu-item-img" src="images/menu/tagliatelle.jpg" alt="Тальятелле с трюфелем">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Тальятелле с трюфелем</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">1 290 ₽</span>
+        </div>
+        <div class="menu-item-desc">Свежая паста ручной работы, сливочный соус, чёрный трюфель и пармезан 24 месяца.</div>
+        <span class="menu-item-tag">Новинка</span>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="pasta">
+      <img class="menu-item-img" src="images/menu/risotto.jpg" alt="Ризотто">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Ризотто с белыми грибами</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">850 ₽</span>
+        </div>
+        <div class="menu-item-desc">Рис арборио, белые грибы, сливочное масло, пармезан и свежий тимьян.</div>
+        <span class="menu-item-tag">Вегетарианское</span>
+      </div>
+    </div>
+
+    <!-- Пицца -->
+    <div class="menu-item" data-cat="pizza">
+      <img class="menu-item-img" src="images/menu/margherita.jpg" alt="Маргарита">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Маргарита</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">690 ₽</span>
+        </div>
+        <div class="menu-item-desc">Томатный соус San Marzano, моцарелла фиор-ди-латте, свежий базилик.</div>
+        <span class="menu-item-tag">Классика</span>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="pizza">
+      <img class="menu-item-img" src="images/menu/diavola.jpg" alt="Диавола">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Диавола</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">850 ₽</span>
+        </div>
+        <div class="menu-item-desc">Острая салями, моцарелла, перец чили, томатный соус и орегано.</div>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="pizza">
+      <img class="menu-item-img" src="images/menu/quattro.jpg" alt="Кватро Формаджи">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Кватро Формаджи</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">890 ₽</span>
+        </div>
+        <div class="menu-item-desc">Четыре вида сыра: моцарелла, горгонзола, пармезан и проволоне с медом.</div>
+        <span class="menu-item-tag">Вегетарианское</span>
+      </div>
+    </div>
+
+    <!-- Десерты -->
+    <div class="menu-item" data-cat="dolci">
+      <img class="menu-item-img" src="images/menu/tiramisu.jpg" alt="Тирамису">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Тирамису</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">490 ₽</span>
+        </div>
+        <div class="menu-item-desc">Савоярди, маскарпоне, эспрессо, какао — по рецепту из Тревизо.</div>
+        <span class="menu-item-tag">Хит</span>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="dolci">
+      <img class="menu-item-img" src="images/menu/pannacotta.jpg" alt="Панна Котта">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Панна Котта</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">420 ₽</span>
+        </div>
+        <div class="menu-item-desc">Нежнейший сливочный десерт с ванилью и ягодным соусом.</div>
+      </div>
+    </div>
+
+    <div class="menu-item" data-cat="dolci">
+      <img class="menu-item-img" src="images/menu/cannoli.jpg" alt="Канноли">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Канноли Сицилиани</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">460 ₽</span>
+        </div>
+        <div class="menu-item-desc">Хрустящие трубочки с рикоттой, фисташками и апельсиновой цедрой.</div>
+        <span class="menu-item-tag">Новинка</span>
+      </div>
+    </div>
+</div>
+</section>
+
+<script src="js/layout.js" defer></script>
+<script src="js/menu-filter.js" defer></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>

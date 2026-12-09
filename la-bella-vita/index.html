@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Bella Vita — Итальянский ресторан</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-subtitle">С 1987 года</div>
+    <h1>La Bella Vita<em>Вкус настоящей Италии</em></h1>
+    <p>Погрузитесь в атмосферу солнечной Италии — аутентичные рецепты, свежие ингредиенты и вековые традиции в самом сердце города.</p>
+    <div class="hero-buttons">
+      <a href="menu.html" class="btn-primary">Смотреть меню</a>
+      <a href="reservation.html" class="btn-outline">Забронировать столик</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">Прокрутите вниз</div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-images">
+    <img class="about-img-main" src="images/about/interior.jpg" alt="Интерьер">
+    <img class="about-img-small" src="images/about/pasta.jpg" alt="Паста">
+    <div class="about-badge"><span class="num">37</span><span class="txt">лет с вами</span></div>
+  </div>
+  <div class="about-text">
+    <div class="section-label" style="text-align:left">Наша история</div>
+    <h2 class="section-title" style="text-align:left; margin-bottom:20px">Семейные традиции <em>итальянской кухни</em></h2>
+    <p>Ресторан «La Bella Vita» основан в 1987 году семьёй Росси из Тосканы. Мы бережно храним рецепты, передающиеся из поколения в поколение.</p>
+    <p>Наши повара используют только свежие сезонные продукты, а паста и хлеб готовятся вручную каждое утро.</p>
+    <div class="about-stats">
+      <div class="stat"><div class="num">37</div><div class="lbl">Лет опыта</div></div>
+      <div class="stat"><div class="num">80+</div><div class="lbl">Блюд в меню</div></div>
+      <div class="stat"><div class="num">12</div><div class="lbl">Наград</div></div>
+    </div>
+    <a href="about.html" class="btn-primary" style="margin-top:30px; display:inline-block">Узнать больше</a>
+  </div>
+</section>
+
+<section class="menu-section" id="menu-preview">
+  <div class="section-header">
+    <div class="section-label">Наше меню</div>
+    <h2 class="section-title">Избранные <em>блюда</em></h2>
+    <div class="ornament"></div>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-item" data-cat="pasta">
+      <img class="menu-item-img" src="images/menu/carbonara.jpg" alt="Карбонара">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Карбонара Романа</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">790 ₽</span>
+        </div>
+        <div class="menu-item-desc">Спагетти, гуанчале, желтки, пекорино романо и чёрный перец.</div>
+        <span class="menu-item-tag">Хит</span>
+      </div>
+    </div>
+    <div class="menu-item" data-cat="pizza">
+      <img class="menu-item-img" src="images/menu/margherita.jpg" alt="Маргарита">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Маргарита</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">690 ₽</span>
+        </div>
+        <div class="menu-item-desc">Томатный соус San Marzano, моцарелла фиор-ди-латте, базилик.</div>
+      </div>
+    </div>
+    <div class="menu-item" data-cat="dolci">
+      <img class="menu-item-img" src="images/menu/tiramisu.jpg" alt="Тирамису">
+      <div class="menu-item-body">
+        <div class="menu-item-head">
+          <span class="menu-item-name">Тирамису</span>
+          <span class="menu-item-dots"></span>
+          <span class="menu-item-price">490 ₽</span>
+        </div>
+        <div class="menu-item-desc">Савоярди, маскарпоне, эспрессо, какао — по рецепту из Тревизо.</div>
+        <span class="menu-item-tag">Хит</span>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:50px">
+    <a href="menu.html" class="btn-primary">Смотреть всё меню</a>
+  </div>
+</section>
+
+<section class="news-section" id="news">
+  <div class="section-header">
+    <div class="section-label">Что нового</div>
+    <h2 class="section-title">Новости и <em>события</em></h2>
+    <div class="ornament"></div>
+  </div>
+  <div class="news-grid">
+    <article class="news-card">
+      <div class="news-img-wrap">
+        <img class="news-img" src="images/news/news-1.jpg" alt="">
+        <span class="news-date">15 марта</span>
+      </div>
+      <div class="news-body">
+        <div class="news-cat">Меню</div>
+        <h3 class="news-title">Весеннее меню уже здесь!</h3>
+        <p class="news-excerpt">Новые блюда от шеф-повара: спаржа с пармской ветчиной, ризотто с весенними овощами.</p>
+        <a href="#" class="news-link">Подробнее →</a>
+      </div>
+    </article>
+    <article class="news-card">
+      <div class="news-img-wrap">
+        <img class="news-img" src="images/news/news-2.jpg" alt="">
+        <span class="news-date">8 марта</span>
+      </div>
+      <div class="news-body">
+        <div class="news-cat">События</div>
+        <h3 class="news-title">Вечер итальянского вина</h3>
+        <p class="news-excerpt">Дегустация лучших вин Тосканы. Пять сортов с авторскими закусками. 22 марта в 19:00.</p>
+        <a href="#" class="news-link">Записаться →</a>
+      </div>
+    </article>
+    <article class="news-card">
+      <div class="news-img-wrap">
+        <img class="news-img" src="images/news/news-3.jpg" alt="">
+        <span class="news-date">1 марта</span>
+      </div>
+      <div class="news-body">
+        <div class="news-cat">Ресторан</div>
+        <h3 class="news-title">Новый шеф-повар из Болоньи</h3>
+        <p class="news-excerpt">Представляем Марко Бенедетти — обладателя звезды Michelin.</p>
+        <a href="#" class="news-link">Читать →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section style="text-align:center; background:var(--dark-green); color:var(--cream); padding:80px 30px">
+  <h2 style="font-family:var(--font-display); font-size:clamp(32px,4vw,48px); margin-bottom:20px">
+    Готовы попробовать <em style="color:var(--gold)">настоящую Италию?</em>
+  </h2>
+  <p style="max-width:600px; margin:0 auto 30px; color:rgba(248,243,234,0.8)">
+    Забронируйте столик — и мы позаботимся о вашем вечере.
+  </p>
+  <a href="reservation.html" class="btn-primary">Забронировать столик</a>
+</section>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-icon">✓</div>
+    <h3>Заявка отправлена!</h3>
+    <p>Спасибо! Мы свяжемся с вами в течение 15 минут.</p>
+    <button onclick="closeModal()">Отлично</button>
+  </div>
+</div>
+
+<script src="js/layout.js" defer></script>
+<script src="js/animations.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+:root {
+  --cream: #f8f3ea;
+  --dark-green: #1a3c2e;
+  --olive: #4a5d3a;
+  --gold: #c9a961;
+  --wine: #7a1f2b;
+  --terracotta: #c86b4f;
+  --text-dark: #2b2b2b;
+
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-accent: 'Cormorant Garamond', serif;
+
+  --section-padding: 120px 60px;
+  --container-max: 1400px;
+
+  --transition-fast: 0.3s ease;
+  --transition-smooth: 0.4s ease;
+}
